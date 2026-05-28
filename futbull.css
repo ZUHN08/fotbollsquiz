@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #0b6623;
+  color: white;
+}
+
+header {
+  background-color: #064d1a;
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  border-radius:5px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  color: rgb(29, 74, 29);
+}
+
+#answers button {
+  display: block;
+  width: 200px;
+  margin: 10px auto;
+}
+
+.hidden {
+  display: none;
+}
+
+.correct {
+  background-color: green;
+}
+
+.wrong {
+  background-color: red;
+}
+#start-btn {
+  background-color: #064d1a;
+  color: white;
+}
+h1{
+  font-size: 36px;
+}
